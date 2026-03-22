@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Kumar | The Story of a Developer</title>
+  <meta name="description" content="Nikhil Kumar — MERN Stack Developer. A storytelling portfolio of my journey in code." />
+  <meta name="keywords" content="Nikhil Kumar, Full Stack Developer, MERN Stack, Storytelling Portfolio" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo">NK<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#prologue"   class="nav-link" data-section="prologue">Prologue</a></li>
+        <li><a href="#arsenal"    class="nav-link" data-section="arsenal">The Arsenal</a></li>
+        <li><a href="#creations"  class="nav-link" data-section="creations">Creations</a></li>
+        <li><a href="#training"   class="nav-link" data-section="training">Training Ground</a></li>
+        <li><a href="#milestones" class="nav-link" data-section="milestones">Milestones</a></li>
+        <li><a href="#extracurricular" class="nav-link" data-section="extracurricular">Extracurricular</a></li>
+        <li><a href="#epilogue"   class="nav-link" data-section="epilogue">Epilogue</a></li>
+      </ul>
+      <a href="mailto:nikhilkumar.cnct@gmail.com" class="nav-cta" id="nav-cta">Let's Talk →</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#prologue"   class="mob-link">Prologue</a></li>
+      <li><a href="#arsenal"    class="mob-link">The Arsenal</a></li>
+      <li><a href="#creations"  class="mob-link">Creations</a></li>
+      <li><a href="#training"   class="mob-link">Training</a></li>
+      <li><a href="#milestones" class="mob-link">Milestones</a></li>
+      <li><a href="#extracurricular" class="mob-link">Extracurricular</a></li>
+      <li><a href="#epilogue"   class="mob-link">Epilogue</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-container">
+
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span> Every great app starts with a story.
+      </div>
+
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-hi">I am</span>
+        <span class="hero-name">Nikhil Kumar</span>
+      </h1>
+
+      <div class="hero-role" id="hero-role">
+        <span class="role-static">And I write chapters in </span>
+        <span class="role-dynamic" id="typing-text"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+
+      <p class="hero-tagline" id="hero-tagline" style="font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--accent); margin-top: 10px;">
+        "Not just writing code — crafting interactive narratives."
+      </p>
+
+      <div class="hero-actions" id="hero-actions">
+        <a href="#prologue" class="btn-primary">Read My Story</a>
+        <a href="https://github.com/nikhilkumar-05" target="_blank" class="btn-secondary">View GitHub</a>
+        <a href="CV.pdf" download class="btn-secondary">Download Resume 📄</a>
+      </div>
+
+      <div class="hero-tech-row" style="margin-top: 40px;">
+        <span class="tech-badge">C++</span>
+        <span class="tech-badge">React</span>
+        <span class="tech-badge">Node.js</span>
+        <span class="tech-badge">MongoDB</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Begin Chapter 1</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== PROLOGUE (About & Education) ===== -->
+  <section class="section about" id="prologue">
+    <div class="container">
+      <div class="section-label reveal">Chapter 01</div>
+      <h2 class="section-heading reveal">The Prologue</h2>
+
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <p class="story-text">Every developer has an origin story. Mine didn't start with a flashy MacBook, but with a quiet curiosity in <strong>Renukoot, Uttar Pradesh</strong>.</p>
+          <p class="story-text">I learned early on that logic and creativity aren't opposites — they are partners. From scoring <strong>93% in my Matriculation</strong> to securing a <strong>7.28 CGPA in my B.Tech CSE at Lovely Professional University</strong> (expected completion in 2026), my academic journey has been about building a relentless foundation.</p>
+          <p class="story-text">I thrive on <strong>Analytical Reasoning, Agile Development, and Rapid Technology Adoption</strong>. I'm not just here to write lines of code; I'm here to solve real-world problems through scalable, robust architecture.</p>
+          
+          <div class="one-liner">
+            <span class="ol-icon">🏫</span>
+            <p><strong>Lovely Professional University (2022 - Present)</strong><br/>B.Tech in Computer Science and Engineering</p>
+          </div>
+        </div>
+
+        <div class="about-card-wrap reveal">
+          <div class="about-card" id="about-card">
+            <div class="ac-avatar">NK</div>
+            <div class="ac-name">Nikhil Kumar</div>
+            <div class="ac-role">Full Stack Developer</div>
+            <div class="ac-focus">📍 Phagwara, Punjab (LPU)</div>
+            <div class="ac-links" style="flex-wrap: wrap; margin-top: 15px;">
+              <a href="https://linkedin.com/in/nikhilkumar2005" target="_blank" class="acl">LinkedIn ↗</a>
+              <a href="https://github.com/nikhilkumar-05" target="_blank" class="acl">GitHub ↗</a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THE ARSENAL (Skills) ===== -->
+  <section class="section skills" id="arsenal" style="background: #fafafa;">
+    <div class="container skills-container">
+      <div class="skills-left reveal">
+        <div class="section-label" style="color: #d4af37;">MY SKILLS</div>
+        <h2 class="section-heading" style="margin-bottom: 24px; color: #1a1a2e; font-family: var(--font-head); font-style: normal; letter-spacing: -0.02em;">Technologies and<br>tools I use</h2>
+        <div style="width: 40px; height: 4px; background: #d4af37; border-radius: 2px;"></div>
+      </div>
+      
+      <div class="skills-right reveal">
+        <!-- Core Languages -->
+        <div class="skill-square"><i class="devicon-c-plain"></i><span>C</span></div>
+        <div class="skill-square"><i class="devicon-cplusplus-plain"></i><span>C++</span></div>
+        <div class="skill-square"><i class="devicon-python-plain"></i><span>Python</span></div>
+        <div class="skill-square"><i class="devicon-php-plain"></i><span>PHP</span></div>
+        <div class="skill-square"><i class="devicon-javascript-plain"></i><span>JavaScript</span></div>
+        
+        <!-- Frontend -->
+        <div class="skill-square"><i class="devicon-html5-plain"></i><span>HTML5</span></div>
+        <div class="skill-square"><i class="devicon-css3-plain"></i><span>CSS3</span></div>
+        <div class="skill-square"><i class="devicon-react-original"></i><span>React</span></div>
+        <div class="skill-square"><i class="devicon-redux-original"></i><span>Redux Toolkit</span></div>
+        <div class="skill-square"><i class="devicon-tailwindcss-plain"></i><span>Tailwind CSS</span></div>
+        
+        <!-- Backend & Frameworks -->
+        <div class="skill-square"><i class="devicon-nodejs-plain"></i><span>Node.js</span></div>
+        <div class="skill-square"><i class="devicon-express-original" style="color: #1f2937;"></i><span>Express.js</span></div>
+        <div class="skill-square"><i class="devicon-laravel-original"></i><span>Laravel</span></div>
+        <div class="skill-square"><i class="devicon-socketio-original"></i><span>Socket.IO</span></div>
+        <div class="skill-square"><i class="devicon-vercel-original"></i><span>Vercel</span></div>
+        
+        <!-- Database & Tools -->
+        <div class="skill-square"><i class="devicon-mongodb-plain"></i><span>MongoDB</span></div>
+        <div class="skill-square"><i class="devicon-mongoose-original"></i><span>Mongoose</span></div>
+        <div class="skill-square"><i class="devicon-git-plain"></i><span>Git</span></div>
+        <div class="skill-square"><i class="devicon-github-original"></i><span>GitHub</span></div>
+        <div class="skill-square"><i class="devicon-postman-plain"></i><span>Postman</span></div>      </div>
+    </div>
+  </section>
+
+  <!-- ===== CREATIONS (Projects) ===== -->
+  <!-- ===== CREATIONS (Projects) ===== -->
+  <section class="section projects" id="creations" style="background: #ffffff; border-top: 1px solid var(--border);">
+    <div class="container" style="max-width: 1200px;">
+      
+      <div class="projects-header reveal" style="text-align: center; margin-bottom: 60px;">
+        <div class="section-label" style="color: #d4af37; margin-bottom: 20px;">MY PROJECTS</div>
+        <h2 class="section-heading" style="color: #1a1a2e; margin-bottom: 30px; font-family: var(--font-head); font-style: normal;">Showcasing my journey of innovation and creativity</h2>
+        <div style="width: 40px; height: 3px; background: #d4af37; border-radius: 2px; margin: 0 auto;"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- CareSync -->
+        <div class="project-card-new reveal">
+          <div class="pcn-img">
+            <img src="3.png" alt="CareSync Medicare">
+          </div>
+          <div class="pcn-content">
+            <h3 class="pcn-title">CareSync mediCare 2.0</h3>
+            <p class="pcn-desc">A full-stack healthcare platform enabling patient registration, doctor dashboards, and seamless appointment scheduling with real-time sync.</p>
+            <div class="pcn-stack">
+              <span>React 19</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Socket.IO</span>
+            </div>
+            <div class="pcn-actions">
+              <a href="https://github.com/nikhilkumar-05/mediCare_2.0" target="_blank" class="pcn-btn-gh"><i class="devicon-github-original"></i> View on GitHub</a>
+              <a href="https://medi-care-2-0.vercel.app/" target="_blank" class="pcn-btn-live">Live Project ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Talk-A-Tive -->
+        <div class="project-card-new reveal">
+          <div class="pcn-img">
+            <img src="4.png" alt="Talk-A-Tive Chat App">
+          </div>
+          <div class="pcn-content">
+            <h3 class="pcn-title">Talk-A-Tive</h3>
+            <p class="pcn-desc">A real-time messaging platform supporting private and group conversations with live typing indicators and secure JWT lockdown.</p>
+            <div class="pcn-stack">
+              <span>MERN Stack</span><span>Socket.IO</span><span>JWT</span><span>Chakra UI</span>
+            </div>
+            <div class="pcn-actions">
+              <a href="https://github.com/nikhilkumar-05/mern-chat-app" target="_blank" class="pcn-btn-gh"><i class="devicon-github-original"></i> View on GitHub</a>
+              <a href="https://mern-chat-app-yew2.vercel.app/" target="_blank" class="pcn-btn-live">Live Project ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- StressSensei -->
+        <div class="project-card-new reveal">
+          <div class="pcn-img">
+            <img src="2.png" alt="StressSensei Voice AI">
+          </div>
+          <div class="pcn-content">
+            <h3 class="pcn-title">StressSensei</h3>
+            <p class="pcn-desc">Listening to the unseen. A voice-based stress detection system that analyzes speech patterns via ML models to proactively estimate stress levels.</p>
+            <div class="pcn-stack">
+              <span>HTML/CSS</span><span>JS</span><span>Web Audio API</span><span>MediaRecorder</span>
+            </div>
+            <div class="pcn-actions">
+              <a href="https://github.com/nikhilkumar-05/StressSensei" target="_blank" class="pcn-btn-gh"><i class="devicon-github-original"></i> View on GitHub</a>
+              <a href="https://stress-sensei.vercel.app/" target="_blank" class="pcn-btn-live">Live Project ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elite Golf Club -->
+        <div class="project-card-new reveal">
+          <div class="pcn-img">
+            <img src="1.png" alt="Elite Golf Club">
+          </div>
+          <div class="pcn-content">
+            <h3 class="pcn-title">Elite Golf Club</h3>
+            <p class="pcn-desc">A premium golf club website built with semantic HTML5 structuring, responsive CSS3 styling, and high-quality Vanilla JS & GSAP interactivity tailored for an elegant user experience.</p>
+            <div class="pcn-stack">
+              <span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>GSAP</span>
+            </div>
+            <div class="pcn-actions">
+              <a href="https://github.com/nikhilkumar-05/golf_club" target="_blank" class="pcn-btn-gh"><i class="devicon-github-original"></i> View on GitHub</a>
+              <a href="https://golf-club-ashy.vercel.app/" target="_blank" class="pcn-btn-live">Live Project ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRAINING GROUND (DSA) ===== -->
+  <section class="section dsa" id="training">
+    <div class="container">
+      <div class="section-label reveal">Chapter 04</div>
+      <h2 class="section-heading reveal">The Training Ground</h2>
+
+      <div class="training-story reveal">
+        <p class="story-text">Raw talent requires discipline. To ensure my code is both scalable and efficient, I stepped into the hyper-focused realm of competitive problem solving.</p>
+      </div>
+
+      <div class="dsa-grid" style="grid-template-columns: 1fr; margin-top: 30px;">
+
+        <div class="dsa-card reveal" style="display: flex; gap: 30px; align-items: center; flex-wrap: wrap;">
+          <div style="flex: 1; min-width: 250px;">
+            <div class="dsa-status-badge approach-badge" style="margin-bottom: 15px;">⚔️ Summer 2025</div>
+            <h3 style="font-size: 1.5rem;">DSA Summer Bootcamp</h3>
+            <p style="margin-bottom: 15px;">An intensive forge where I honed core problem-solving strategies and algorithm design.</p>
+            <ul class="story-bullets" style="padding-left: 0; color: var(--ink-2); font-size: 0.95rem;">
+              <li>Conquered <strong>150+ structured algorithms</strong>.</li>
+              <li>Mastered arrays, strings, recursion, backtracking, trees, graphs, and DP.</li>
+              <li>Achieved deep intuition for Time and Space Complexity (Big-O analysis).</li>
+            </ul>
+          </div>
+          <div style="flex: 1; min-width: 250px; display: flex; align-items: center; justify-content: center;">
+            <a href="https://drive.google.com/file/d/1R3BjH98xmQfrHiEwZ_AZ0XY_abhNbpm8/view?usp=drive_link" target="_blank" style="display: block; transition: transform 0.2s; width: 100%; max-width: 450px;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+              <img src="10.png" alt="DSA Bootcamp Stats" style="width: 100%; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 14px rgba(0,0,0,0.05);">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MILESTONES (Achievements & Certs) ===== -->
+  <section class="section achievements" id="milestones">
+    <div class="container">
+      <div class="section-label reveal">Chapter 05</div>
+      <h2 class="section-heading reveal">Trophies & Milestones</h2>
+
+      <div class="achievements-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); align-items: stretch;">
+        
+        <!-- Achievement 1 -->
+        <div class="ach-item reveal" style="text-align: left; display: flex; flex-direction: column;">
+          <span class="ach-icon" style="background: #e0f2fe; color: #0284c7; display: inline-flex; width: 44px; justify-content: center; padding: 10px; border-radius: 12px; margin-bottom: 0;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+          </span>
+          <h3 style="margin: 15px 0 8px; font-family: var(--font-head); color: var(--accent);">Salesforce Mountaineer</h3>
+          <p class="story-text" style="font-size: 0.95rem;">Conquered the Trailhead challenges, earning <strong>45 badges and 45,000+ points</strong> mastering CRM and Cloud fundamentals.</p>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="ach-item reveal" style="text-align: left; display: flex; flex-direction: column;">
+          <span class="ach-icon" style="background: #fef08a; color: #a16207; display: inline-flex; width: 44px; justify-content: center; padding: 10px; border-radius: 12px; margin-bottom: 0;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </span>
+          <h3 style="margin: 15px 0 8px; font-family: var(--font-head); color: var(--accent);">Hackathon Excellence</h3>
+          <p class="story-text" style="font-size: 0.95rem;">Ranked in the <strong>Top 5%</strong> at HackWithVertos (200+ participants) for rapid prototyping and elite team collaboration. <span style="display: block; margin-top: 8px; font-size: 0.8rem; color: var(--ink-3);">Feb '24</span></p>
+        </div>
+
+        <!-- Certifications -->
+        <div class="ach-item reveal" style="text-align: left; grid-column: 1 / -1; padding: 35px;">
+          <h3 style="margin-bottom: 24px; font-family: var(--font-head); color: var(--accent); font-size: 1.4rem; display: flex; align-items: center; gap: 10px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>
+            Scrolls of Certification
+          </h3>
+          <div style="display: flex; flex-direction: column; gap: 15px; font-family: var(--font-mono); font-size: 0.85rem;">
+            
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border); padding-bottom: 12px;">
+              <a href="https://coursera.org/share/b73bb0715876fd13a5ff1cc91472a243" target="_blank" style="text-decoration: none; color: inherit; transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><span style="color: var(--ink-2);"><strong style="color: var(--ink);">The Bits and Bytes of Computer Networking</strong> — Google ↗</span></a>
+              <span style="color: var(--ink-3); flex-shrink: 0; margin-left: 20px;">Mar '26</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border); padding-bottom: 12px;">
+              <a href="https://drive.google.com/file/d/1OCwXx7Ldu98z_EFOU3r4bypn04NSdHXR/view" target="_blank" style="text-decoration: none; color: inherit; transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><span style="color: var(--ink-2);"><strong style="color: var(--ink);">Privacy and Security in Online Social Media</strong> — NPTEL ↗</span></a>
+              <span style="color: var(--ink-3); flex-shrink: 0; margin-left: 20px;">Apr '25</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border); padding-bottom: 12px;">
+              <a href="https://drive.google.com/file/d/1u_RA-HY7PZNik5Ds7L4Pysud6vMUHYoO/view" target="_blank" style="text-decoration: none; color: inherit; transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><span style="color: var(--ink-2);"><strong style="color: var(--ink);">HackWithVertos Hackathon</strong> — Participant ↗</span></a>
+              <span style="color: var(--ink-3); flex-shrink: 0; margin-left: 20px;">Feb '24</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <a href="https://www.freecodecamp.org/certification/fccaa837159-a6b4-4b54-bac6-abccb4f3a613/responsive-web-design" target="_blank" style="text-decoration: none; color: inherit; transition: opacity 0.2s;" onmouseover="this.style.opacity=0.7" onmouseout="this.style.opacity=1"><span style="color: var(--ink-2);"><strong style="color: var(--ink);">Legacy Responsive Web Design V8</strong> — FreeCodeCamp ↗</span></a>
+              <span style="color: var(--ink-3); flex-shrink: 0; margin-left: 20px;">Nov '23</span>
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXTRACURRICULAR ===== -->
+  <section class="section extracurricular" id="extracurricular" style="background: #fafafa; border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-label reveal">Chapter 06</div>
+      <h2 class="section-heading reveal">Beyond the Screen</h2>
+      <p class="story-text reveal" style="max-width: 700px; margin-bottom: 50px;">Code is only one part of the story. I actively participate in community events, volunteer projects, and cultural celebrations to grow outside my IDE.</p>
+
+      <div class="extra-grid">
+        
+        <!-- Kids / Project Chhalaang -->
+        <div class="extra-card reveal">
+          <div class="ec-img"><img src="7.png" alt="Project Chhalaang"></div>
+          <div class="ec-content">
+            <h3 class="ec-title">Project Chhalaang</h3>
+            <p class="ec-desc">Empowering children through sports and life skills development. Focused on enhancing learning outcomes through physical activity and meaningful engagement.</p>
+          </div>
+        </div>
+
+        <!-- Games with Children -->
+        <div class="extra-card reveal">
+          <div class="ec-img"><img src="5.png" alt="Playing Games with Children"></div>
+          <div class="ec-content">
+            <h3 class="ec-title">Playing Games</h3>
+            <p class="ec-desc">Conducted interactive games to encourage teamwork, physical activity, and social bonding, creating a joyful, play-based learning environment.</p>
+          </div>
+        </div>
+
+        <!-- Yoga Day -->
+        <div class="extra-card reveal">
+          <div class="ec-img"><img src="6.png" alt="International Yoga Day"></div>
+          <div class="ec-content">
+            <h3 class="ec-title">Intl. Yoga Day 2024</h3>
+            <p class="ec-desc">Participated on 21st June 2024, promoting physical and mental well-being while guiding kids to adopt healthy habits through basic yoga practices.</p>
+          </div>
+        </div>
+
+        <!-- Doctors Day -->
+        <div class="extra-card reveal">
+          <div class="ec-img"><img src="8.png" alt="Doctors Day Celebration"></div>
+          <div class="ec-content">
+            <h3 class="ec-title">Doctors’ Day Celebration</h3>
+            <p class="ec-desc">Honored and appreciated medical professionals for their dedication on 1st July by presenting gifts as a gesture of gratitude and recognition.</p>
+          </div>
+        </div>
+
+        <!-- Jagannath Craft -->
+        <div class="extra-card reveal" style="grid-column: 1 / -1; max-width: 600px; margin: 0 auto;">
+          <div class="ec-img"><img src="9.png" alt="Jagannath Craft"></div>
+          <div class="ec-content">
+            <h3 class="ec-title">Jagannath Craft (Rath Yatra '25)</h3>
+            <p class="ec-desc">Created handcrafted artwork of Lord Jagannath, showcasing creativity and cultural expression with deep attention to detail and traditional craft design.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EPILOGUE (Contact) ===== -->
+  <section class="section contact" id="epilogue">
+    <div class="container">
+      <div class="section-label reveal">Chapter 07</div>
+      <h2 class="section-heading reveal">The Epilogue</h2>
+      
+      <p class="contact-sub reveal" style="max-width: 600px; font-size: 1.2rem; margin-bottom: 40px;">
+        Every story has a turning point. <br>
+        If your team needs a developer who values clean code, robust architecture, and continuous learning... <strong>this is where our stories merge.</strong>
+      </p>
+
+      <div class="looking-for-box reveal" style="background: #f0fdf4; border: 1px solid #bbf7d0; padding: 20px 24px; border-radius: var(--radius); max-width: 600px; margin-bottom: 40px;">
+        <h3 style="font-family: var(--font-head); color: #166534; font-size: 1.1rem; margin-bottom: 8px; display: flex; align-items: center; gap: 8px;">🎯 What I'm Looking For</h3>
+        <p style="color: #15803d; font-size: 0.95rem; line-height: 1.6;">
+          Currently seeking a <strong>Junior Full Stack Developer</strong> or <strong>SDE role</strong>. I am open to remote, hybrid, or on-site opportunities where I can contribute to building scalable and meaningful products.
+        </p>
+      </div>
+
+      <div class="contact-cta reveal" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+        <a href="mailto:nikhilkumar.cnct@gmail.com" class="btn-primary btn-large" style="font-size: 1.1rem; padding: 18px 40px;">
+          Send an Owl (Email) 🦉
+        </a>
+
+      </div>
+
+      <div class="social-row reveal" style="margin-top: 50px;">
+        <a href="https://github.com/nikhilkumar-05" target="_blank" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.82 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.79 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          github.com/nikhilkumar-05
+        </a>
+        <a href="https://linkedin.com/in/nikhilkumar2005" target="_blank" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg>
+          linkedin.com/in/nikhilkumar2005
+        </a>
+        <a href="https://x.com/KumarNikhi47864" target="_blank" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          x.com/KumarNikhi47864
+        </a>
+        <a href="https://leetcode.com/u/nikhilkkumar-05/" target="_blank" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.252c.075-.245.242-.519.502-.857.067-.087.14-.179.223-.274l3.856-4.128 5.405-5.786a.227.227 0 0 1 .158-.073.228.228 0 0 1 .159.073l5.421 5.811c.324.347.532.795.59 1.256.059.46-.05 .928-.313 1.32-.266.398-.679.68-1.151.789a1.959 1.959 0 0 1-.416.033h-7.662a1.375 1.375 0 0 0-1.373 1.375c0 .76.615 1.376 1.373 1.376h7.662a4.7 4.7 0 0 0 2.876-.983 4.672 4.672 0 0 0 1.62-2.316 4.71 4.71 0 0 0 .151-1.439 4.672 4.672 0 0 0-.616-1.892 4.72 4.72 0 0 0-1.196-1.523l-5.42-5.81a2.98 2.98 0 0 0-2.071-.958z"/></svg>
+          leetcode.com/u/nikhilkkumar-05
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>The Story of <strong>Nikhil Kumar</strong></span>
+      <span>2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
